@@ -45,4 +45,4 @@ console.assert(distance("vvvvvv") === 35);
 // read from file and remove any whitespace
 const input = fs.readFileSync('input.txt', 'utf8').trim();
 console.log(distance(input));
-// answer is 3242
+// answer is 3270
