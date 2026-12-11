@@ -57,7 +57,7 @@ Things I got wrong, alternative approaches, and key takeaways.
 <sub>Automatically updated by a GitHub Action on every push.</sub>
 
 <!-- progress:start -->
-**Easy:** 3 · **Medium:** 4 · **Hard:** 0 · **Total:** 8
+**Easy:** 4 · **Medium:** 4 · **Hard:** 0 · **Total:** 9
 
 | # | Problem | Difficulty | Topic | Python | JavaScript |
 | --- | --- | --- | --- | --- | --- |
@@ -69,4 +69,5 @@ Things I got wrong, alternative approaches, and key takeaways.
 | 455 | [Assign Cookies](problems/two_pointers/455.py) | Easy | two_pointers | [✅](problems/two_pointers/455.py) |  |
 | 643 | [Maximum Average Subarray I](problems/sliding_window/643.js) | ? | sliding_window |  | [✅](problems/sliding_window/643.js) |
 | 948 | [Bag Of Tokens](problems/two_pointers/948.js) | Medium | two_pointers |  | [✅](problems/two_pointers/948.js) |
+| 2379 | [Minimum Recolors to Get K Consecutive Black Blocks](problems/sliding_window/2379.js) | Easy | sliding_window |  | [✅](problems/sliding_window/2379.js) |
 <!-- progress:end -->
